@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="org_logo.jpg" alt="sEMG Hand Control Group 24 Logo" width="180" />
+  <img src="https://raw.githubusercontent.com/sEMG-Based-Hand-Control-System/wearable-semg-control-phase2/main/docs/org_logo.jpg" alt="sEMG Hand Control Group 24 Logo" width="180" />
 </p>
 
 <h1 align="center">sEMG-Based Hand Control System — FYP Group 24</h1>
