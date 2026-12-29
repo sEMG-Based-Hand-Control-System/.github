@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="org_logo.png" alt="sEMG Hand Control Group 24 Logo" width="180" />
+  <img src="org_logo.jpg" alt="sEMG Hand Control Group 24 Logo" width="180" />
 </p>
 
 <h1 align="center">sEMG-Based Hand Control System — FYP Group 24</h1>
